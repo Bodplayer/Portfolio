@@ -12,7 +12,7 @@ Tech I use:
 Python · SQL · PostgreSQL · FastAPI · Docker · Git
 
 Currently learning:
-Java / C++ / Unity, testing, CI/CD / SQL
+Java / C++ / Unity, testing, CI/CD 
 
 Contact:
 https://www.linkedin.com/in/ali-majid2008/ · ali.als.majid@gmail.com
