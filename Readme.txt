@@ -4,7 +4,7 @@ First-year Computer Science student at City St George's, University of London,
 interested in software engineering and game development.
 
 What I'm working on:
-- TfL Commuter & Campus Room Tracker**: FastAPI + PostgreSQL service with
+- TfL Commuter & Campus Room Tracker: FastAPI + PostgreSQL service with
   a live TfL poller, deployed on Docker (WIP)
 - A small game in Unity/Godot (coming spring 2027)
 
